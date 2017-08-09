@@ -6,10 +6,10 @@ The project was done in Java.
 
 ## CONTRIBUTORS
 <ul>
-  <li><b>Ashutosh Singh</li>
-  <li>Limeng Shen</li>
-  <li>Nabilahmed Patel</li>
-  <li>Shet Prajval</li>
-  <li>Tejaswini Mariyada</li>
-  <li>Wenbo Hu</b></li>
+  <li><b>Ashutosh Singh</b></li>
+  <li><b>Limeng Shen</b></li>
+  <li><b>Nabilahmed Patel</b></li>
+  <li><b>Shet Prajval</b></li>
+  <li><b>Tejaswini Mariyada</b></li>
+  <li><b>Wenbo Hu</b></li>
 </ul>
